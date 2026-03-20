@@ -1,1 +1,1 @@
-Welcome to the device-stm32 wiki!
+Hello, the main purpose of this wiki is so that any learning that occurs can be put somewhere neatly (that's not my logbook). This is also my first attempt at a wiki/docs, so any advice would be greatly appreciated, thanks!
